@@ -11,4 +11,4 @@ Here's a quick guide on how to work on this repository.
 5. Push your work back up to your branch.
     * `git push`
 7. Create a pull request, setting `master` as the destination branch
-8. Add @ritcheyer as a watcher or approver.
+8. Add `@ritcheyer` as a watcher or approver.
